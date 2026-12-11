@@ -307,7 +307,7 @@ const App = () => {
   }, [records, selectedMonth, staffList]);
 
   return (
-    <div className="min-h-screen bg-slate-50 p-4 md:p-8 font-sans overflow-x-auto">
+    <div className="min-h-screen w-fit min-w-full bg-slate-50 p-4 md:p-8 font-sans">
       {/* 一鍵刪除確認視窗 */}
       {showClearConfirm && (
         <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
