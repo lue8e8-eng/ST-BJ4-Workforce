@@ -589,4 +589,25 @@ const App = () => {
                                 <button onClick={() => startEditing(r)} className="p-2 text-blue-400 hover:text-blue-600 hover:bg-blue-50 rounded-full transition-all">
                                   <Edit2 size={16} />
                                 </button>
-                                <button onClick={() => handleDelete(r.id)} className="p-2 text-slate-200 hover:text
+                              <button onClick={() => handleDelete(r.id)} className="p-2 text-slate-200 hover:text-rose-600 hover:bg-rose-50 rounded-full transition-all">
+                                  <Trash2 size={16} />
+                                </button>
+                              </>
+                            )}
+                          </div>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+              {records.length === 0 && <div className="p-20 text-center text-slate-400 italic">目前尚無資料，請從左側開始打卡</div>}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default App;
